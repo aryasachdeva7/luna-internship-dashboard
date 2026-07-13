@@ -1,6 +1,6 @@
 # Luna Internship Dashboard
 
-> A two-month internship case study, built as an interactive dashboard — covering socials growth, content production, ORM, operational processes, and cross-team coordination at [Nexxbase / Luna](https://lunazone.com).
+> A three-month internship case study, built as an interactive dashboard - covering socials growth, content production, ORM, operational processes, and cross-team coordination at [Nexxbase / Luna](https://lunazone.com).
 
 ![Luna Internship](https://img.shields.io/badge/Luna-Internship%20Report-F5F85D?style=for-the-badge&labelColor=000000)
 ![Status](https://img.shields.io/badge/Status-Live-3a8a3a?style=for-the-badge&labelColor=000000)
@@ -14,7 +14,7 @@
 
 ## 🧠 The Problem
 
-Two months of internship work spans dozens of small wins, ongoing experiments, and cross-functional tasks — the kind of work that's easy to summarize in a bullet-point list but hard to actually *feel* the scope of.
+Two months of internship work spans dozens of small wins, ongoing experiments, and cross-functional tasks - the kind of work that's easy to summarize in a bullet-point list but hard to actually *feel* the scope of.
 
 A plain document or slide deck flattens all of that into the same visual weight. It doesn't show growth, doesn't let someone jump straight to what they care about, and doesn't hold up as something worth sharing beyond a one-time review.
 
@@ -22,21 +22,21 @@ A plain document or slide deck flattens all of that into the same visual weight.
 
 ## ✅ The Solution
 
-An interactive, tabbed dashboard that turns the internship into something explorable — real follower growth rendered as animated counters, platform-by-platform breakdowns, and direct links to the actual proof of work (creator drives, ad analyses, Reddit threads, LinkedIn posts, and the CX tool built along the way).
+An interactive, tabbed dashboard that turns the internship into something explorable - real follower growth rendered as animated counters, platform-by-platform breakdowns, and direct links to the actual proof of work (creator drives, ad analyses, Reddit threads, LinkedIn posts, and the CX tool built along the way).
 
-No frameworks, no build step — a single HTML file that runs anywhere.
+No frameworks, no build step - a single HTML file that runs anywhere.
 
 ---
 
 ## ⚡ Features
 
 - **Sidebar navigation** across 10 sections, with a sliding active-tab indicator and live progress tracker
-- **Animated KPI counters** — Instagram, LinkedIn, and TikTok growth count up on load
-- **Platform-specific layouts** — growth bars, timelines, comparison columns, and feature grids, each tailored to the story being told
-- **Embedded proof of work** — clickable links to creator drives, competitor ad analyses, and a downloadable PDF of Reddit posts/comments (all self-contained in the file, no external hosting required)
-- **Honest self-assessment** — flags what didn't grow as clearly as what did (Twitter/X, TikTok reach)
-- **Fully responsive** — sidebar collapses and layouts stack cleanly on mobile
-- **On-brand throughout** — Luna's black / light-gray / yellow (#F5F85D) system, Geist + Geist Mono typography, zero border-radius
+- **Animated KPI counters** - Instagram, LinkedIn, and TikTok growth count up on load
+- **Platform-specific layouts** - growth bars, timelines, comparison columns, and feature grids, each tailored to the story being told
+- **Embedded proof of work** - clickable links to creator drives, competitor ad analyses, and a downloadable PDF of Reddit posts/comments (all self-contained in the file, no external hosting required)
+- **Honest self-assessment** - flags what didn't grow as clearly as what did (Twitter/X, TikTok reach)
+- **Fully responsive** - sidebar collapses and layouts stack cleanly on mobile
+- **On-brand throughout** - Luna's black / light-gray / yellow (#F5F85D) system, Geist + Geist Mono typography, zero border-radius
 
 ---
 
@@ -53,7 +53,7 @@ No frameworks, no build step — a single HTML file that runs anywhere.
 | ORM | CX dashboard, automation, platform ownership |
 | Production | Luna Band shoot, content calendar |
 | Processes | Finance handling and approvals |
-| Coordination | External partners — Wyrd, Orville |
+| Coordination | External partners - Wyrd, Orville |
 
 ---
 
@@ -61,10 +61,10 @@ No frameworks, no build step — a single HTML file that runs anywhere.
 
 | Layer | Tech |
 |---|---|
-| Frontend | Vanilla HTML, CSS, JavaScript — zero frameworks |
+| Frontend | Vanilla HTML, CSS, JavaScript - zero frameworks |
 | Typography | Geist + Geist Mono (Luna brand fonts) |
 | Animation | IntersectionObserver-driven reveals, requestAnimationFrame counters |
-| File handling | Base64-embedded assets (photo, PDFs) — fully self-contained |
+| File handling | Base64-embedded assets (photo, PDFs) - fully self-contained |
 | Hosting | GitHub Pages |
 
 ---
@@ -77,13 +77,13 @@ luna-internship-dashboard/
 └── README.md    ← You're reading it
 ```
 
-Everything — including the profile photo and the two proof-of-work PDFs — is embedded directly in `index.html`, so the file is fully portable with no external dependencies.
+Everything - including the profile photo and the two proof-of-work PDFs - is embedded directly in `index.html`, so the file is fully portable with no external dependencies.
 
 ---
 
 ## 👤 Built by
 
-**Arya Sachdeva** — Social Media Intern, [Nexxbase / Luna](https://lunazone.com)
+**Arya Sachdeva** - Social Media Intern, [Nexxbase / Luna](https://lunazone.com)
 
 Two-month internship review, July 2026.
 
